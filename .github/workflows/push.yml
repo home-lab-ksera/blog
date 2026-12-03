@@ -31,3 +31,5 @@ jobs:
     secrets: inherit
     with:
       image_name: blog
+      # OCI の A1（arm64）で公開する（home-lab-k8s/tasks/oci-cluster.md）。
+      platforms: linux/amd64,linux/arm64

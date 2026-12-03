@@ -1,4 +1,5 @@
-FROM node:26.13.1-alpine AS build
+# build 段の出力（静的ファイル）はアーキテクチャに依存しないので、build を走らせるマシンのまま動かす。
+FROM --platform=$BUILDPLATFORM node:26.13.1-alpine AS build
 
 WORKDIR /app
 

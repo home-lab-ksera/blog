@@ -5,7 +5,8 @@
     "build": "ELEVENTY_ENV=production eleventy",
     "dev": "ELEVENTY_ENV=development eleventy --serve",
     "debug": "eleventy --dryrun",
-    "draft": "node scripts/new-draft.js"
+    "draft": "node scripts/new-draft.js",
+    "test": "node --test scripts/test-site.mjs"
   },
   "devDependencies": {
     "@11ty/eleventy": "^3.1.8"
